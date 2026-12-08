@@ -1,7 +1,7 @@
-# Bonjour je m'appelles Josue kwizera 👋
+# Bonjour, je m'appelle Josue Kwizera 👋
 
-**Je suis actuellement en BTS Sio en alternance ** j'étudie actuellement le codage.
+**Je suis en BTS SIO en alternance.** J'apprends la programmation.
 
-## mon travaille consiste a travailler:
-- Git and GitHub
-- HTML and CSS
+## Ce que j'apprends
+- Git et GitHub
+- HTML et CSS
